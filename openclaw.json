@@ -1,0 +1,187 @@
+{
+  "gateway": {
+    "port": 18798,
+    "mode": "local",
+    "bind": "lan",
+    "auth": {
+      "mode": "token",
+      "token": "f7686e755c91d9934089d3842f110e6e1f8ee8636cbf571c"
+    },
+    "controlUi": {
+      "allowedOrigins": [
+        "http://localhost:18798",
+        "http://127.0.0.1:18798"
+      ]
+    }
+  },
+  "agents": {
+    "defaults": {
+      "workspace": "C:\\Users\\edy\\.openclaw\\workspace",
+      "models": {
+        "moonshot/kimi-k2.5": {
+          "alias": "Kimi"
+        }
+      },
+      "model": {
+        "primary": "moonshot/kimi-k2.5"
+      }
+    },
+    "list": [
+      {
+        "id": "main",
+        "name": "main",
+        "workspace": "C:\\Users\\edy\\.openclaw\\workspace\\main",
+        "agentDir": "C:\\Users\\edy\\.openclaw\\agents\\main\\agent"
+      },
+      {
+        "id": "coding",
+        "name": "coding",
+        "workspace": "C:\\Users\\edy\\.openclaw\\workspace\\coding",
+        "agentDir": "C:\\Users\\edy\\.openclaw\\agents\\coding\\agent",
+        "model": "moonshot/kimi-k2.5"
+      },
+      {
+        "id": "social",
+        "name": "social",
+        "workspace": "C:\\Users\\edy\\.openclaw\\workspace\\social",
+        "agentDir": "C:\\Users\\edy\\.openclaw\\agents\\social\\agent",
+        "model": "moonshot/kimi-k2.5"
+      },
+      {
+        "id": "research",
+        "name": "research",
+        "workspace": "C:\\Users\\edy\\.openclaw\\workspace\\research",
+        "agentDir": "C:\\Users\\edy\\.openclaw\\agents\\research\\agent",
+        "model": "moonshot/kimi-k2.5"
+      },
+      {
+        "id": "manager",
+        "name": "manager",
+        "workspace": "C:\\Users\\edy\\.openclaw\\workspace\\manager",
+        "agentDir": "C:\\Users\\edy\\.openclaw\\agents\\manager\\agent",
+        "model": "moonshot/kimi-k2.5"
+      },
+      {
+        "id": "writing",
+        "name": "writing",
+        "workspace": "C:\\Users\\edy\\.openclaw\\workspace\\writing",
+        "agentDir": "C:\\Users\\edy\\.openclaw\\agents\\writing\\agent",
+        "model": "moonshot/kimi-k2.5"
+      },
+      {
+        "id": "salesman",
+        "name": "salesman",
+        "workspace": "C:\\Users\\edy\\.openclaw\\workspace\\salesman",
+        "agentDir": "C:\\Users\\edy\\.openclaw\\agents\\salesman\\agent",
+        "model": "moonshot/kimi-k2.5"
+      }
+    ]
+  },
+  "wizard": {
+    "lastRunAt": "2026-04-14T06:21:57.843Z",
+    "lastRunVersion": "2026.4.12",
+    "lastRunCommand": "configure",
+    "lastRunMode": "local"
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "moonshot": {
+        "baseUrl": "https://api.moonshot.cn/v1",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "kimi-k2.5",
+            "name": "Kimi K2.5",
+            "reasoning": false,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 262144,
+            "maxTokens": 262144
+          },
+          {
+            "id": "moonshot-v1-8k",
+            "name": "Kimi 8K (Fast)",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 8192,
+            "maxTokens": 4096
+          }
+        ]
+      }
+    }
+  },
+  "auth": {
+    "profiles": {
+      "moonshot:default": {
+        "provider": "moonshot",
+        "mode": "api_key"
+      }
+    }
+  },
+  "acp": {
+    "enabled": true,
+    "allowedAgents": [
+      "coding",
+      "research",
+      "writing",
+      "social",
+      "salesman",
+      "manager"
+    ]
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.4.12",
+    "lastTouchedAt": "2026-04-14T10:40:07.886Z"
+  },
+  "plugins": {
+    "entries": {
+      "moonshot": {
+        "enabled": true
+      },
+      "acpx": {
+        "enabled": true
+      }
+    }
+  },
+  "channels": {
+    "feishu": {
+      "enabled": true,
+      "appId": "cli_a95760a4eb389cd2",
+      "appSecret": "1dJd5Zd2LwD9bI82smxZzcfN8c4hTLIF",
+      "connectionMode": "websocket",
+      "domain": "feishu",
+      "dmPolicy": "allowlist",
+      "allowFrom": [
+        "ou_646c19b5e0f3b1c0d7a1f78daf06fb5d"
+      ],
+      "groupPolicy": "allowlist"
+    }
+  },
+  "bindings": [
+    {
+      "type": "route",
+      "agentId": "main",
+      "match": {
+        "channel": "feishu",
+        "accountId": "default"
+      }
+    }
+  ]
+}

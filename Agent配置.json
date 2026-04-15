@@ -1,0 +1,44 @@
+[
+    {
+        "feishu_name": "openclaw助手",
+        "agent_name": "Agent-main",
+        "app_id": "cli_a95760a4eb389cd2",
+        "app_secret": "1dJd5Zd2LwD9bI82smxZzcfN8c4hTLIF",
+        "agent_session_id": "oc_8c5a81c851a0cccad502f494c30d5dfd"
+    },
+    {
+        "feishu_name": "代码助手",
+        "agent_name": "Agent-coding",
+        "app_id": "cli_a9575e6aeb3cdcdd",
+        "app_secret": "JaC79fdEOa0Dhen31oNrweFqaZqq5NOV",
+        "agent_session_id": "oc_e1f88ce397fc396ce529f5ab563d80ae"
+    },
+    {
+        "feishu_name": "研究助手",
+        "agent_name": "Agent-research",
+        "app_id": "cli_a95758bc8ce29cb0",
+        "app_secret": "Ltr8gAae2fbrPE1xWqjyueHZCtA7kRoT",
+        "agent_session_id": "oc_29212c967feb8a8c070560430781dd00"
+    },
+    {
+        "feishu_name": "助手管家",
+        "agent_name": "Agent-manager",
+        "app_id": "cli_a95759a5ab615cba",
+        "app_secret": "j05LkR63DiUG1G14ruSjUd8RVHRSMr3i",
+        "agent_session_id": "oc_7e29857fa7e2febf308fa45937bb28d6"
+    },
+    {
+        "feishu_name": "写作助手",
+        "agent_name": "Agent-writing",
+        "app_id": "cli_a95755242efa9cca",
+        "app_secret": "mc9Ikc6NF9zKUfrpCApCderawribULAP",
+        "agent_session_id": "oc_ac21618ca98e9ceb7ab773912fadafdd"
+    },
+    {
+        "feishu_name": "销售助手",
+        "agent_name": "Agent-salesman",
+        "app_id": "cli_a9575058aa391cdb",
+        "app_secret": "bgQNwluwCO002vNaZ1KtKNb8jci7tQb",
+        "agent_session_id": "oc_9aea6160d6cf9dcd8e732ee8b957563a"
+    }
+]

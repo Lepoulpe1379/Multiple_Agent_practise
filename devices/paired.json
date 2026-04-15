@@ -1,0 +1,31 @@
+{
+  "d587780a6c50c8cad686c2c4b9d5f065f24159a8aa5d70bd879f817dd103ff75": {
+    "deviceId": "d587780a6c50c8cad686c2c4b9d5f065f24159a8aa5d70bd879f817dd103ff75",
+    "publicKey": "vACS7BaJ7gpKTV4NMEEZYT84aeB_gySsNuQbTbhOUao",
+    "platform": "win32",
+    "clientId": "cli",
+    "clientMode": "probe",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.read"
+    ],
+    "approvedScopes": [
+      "operator.read"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "06nwtM8zHU9CR2apWV2WTON9NAIHxzQLnC67anE8cg0",
+        "role": "operator",
+        "scopes": [
+          "operator.read"
+        ],
+        "createdAtMs": 1776147368067
+      }
+    },
+    "createdAtMs": 1776147368067,
+    "approvedAtMs": 1776147368067
+  }
+}

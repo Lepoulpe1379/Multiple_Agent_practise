@@ -1,0 +1,6 @@
+*.bak
+*.bak.*
+*.clobbered.*
+logs/
+update-check.json
+.claude/

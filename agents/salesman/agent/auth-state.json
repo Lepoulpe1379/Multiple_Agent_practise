@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "lastGood": {
+    "moonshot": "moonshot:default"
+  },
+  "usageStats": {
+    "moonshot:default": {
+      "errorCount": 0,
+      "lastUsed": 1776149752226
+    }
+  }
+}
